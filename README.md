@@ -3,7 +3,10 @@
 
 # 📦 Sistema de Pedidos
 
-Este projeto é uma aplicação Java simples que simula um sistema de pedidos, desenvolvido com foco em **boas práticas de programação orientada a objetos**. Ele permite cadastrar um cliente, criar um pedido com múltiplos itens e exibir um resumo detalhado com valores formatados.
+Este projeto é uma aplicação Java simples que simula um sistema de pedidos, desenvolvido com foco em **boas práticas de programação orientada a objetos**. Ele permite cadastrar um cliente, criar um pedido com múltiplos itens e exibir um resumo detalhado com valores formatados. 
+
+Válido ressaltar que foi criado inicialmente como exercício proposto no curso de Java completo do Nélio Alves, com um diagrama UML sugerido.
+Refatorei as classes e fiz melhorias afim de fornecer maior: legibilidade, facildade de manutenção, modularizaçao e delegação de responsabilidades.
 
 ---
 
